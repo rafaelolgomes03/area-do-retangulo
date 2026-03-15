@@ -1,0 +1,14 @@
+C:\Users\olive\Downloads\àrea do retângulo\bin\Debug\net8.0\àrea do retângulo.exe
+C:\Users\olive\Downloads\àrea do retângulo\bin\Debug\net8.0\àrea do retângulo.deps.json
+C:\Users\olive\Downloads\àrea do retângulo\bin\Debug\net8.0\àrea do retângulo.runtimeconfig.json
+C:\Users\olive\Downloads\àrea do retângulo\bin\Debug\net8.0\àrea do retângulo.dll
+C:\Users\olive\Downloads\àrea do retângulo\bin\Debug\net8.0\àrea do retângulo.pdb
+C:\Users\olive\Downloads\àrea do retângulo\obj\Debug\net8.0\àrea do retângulo.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\olive\Downloads\àrea do retângulo\obj\Debug\net8.0\àrea do retângulo.AssemblyInfoInputs.cache
+C:\Users\olive\Downloads\àrea do retângulo\obj\Debug\net8.0\àrea do retângulo.AssemblyInfo.cs
+C:\Users\olive\Downloads\àrea do retângulo\obj\Debug\net8.0\àrea do retângulo.csproj.CoreCompileInputs.cache
+C:\Users\olive\Downloads\àrea do retângulo\obj\Debug\net8.0\àrea do retângulo.dll
+C:\Users\olive\Downloads\àrea do retângulo\obj\Debug\net8.0\refint\àrea do retângulo.dll
+C:\Users\olive\Downloads\àrea do retângulo\obj\Debug\net8.0\àrea do retângulo.pdb
+C:\Users\olive\Downloads\àrea do retângulo\obj\Debug\net8.0\àrea do retângulo.genruntimeconfig.cache
+C:\Users\olive\Downloads\àrea do retângulo\obj\Debug\net8.0\ref\àrea do retângulo.dll
